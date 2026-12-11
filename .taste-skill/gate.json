@@ -1,0 +1,429 @@
+{
+ "start": "2026-12-11T02:42:57.220Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-11T02:43:24.590Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "block",
+   "reason": "a build is active in /home/dati/Documents/GitHub/ArenasLabs, but no page was found in /home/dati/Documents/GitHub/ArenasLabs, so nothing was checked. If you are",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-11T02:43:27.447Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no page was found in /home/dati/Documents/GitHub/ArenasLabs; told once, stop allowed",
+   "stopHookActive": true
+  },
+  {
+   "at": "2026-12-11T03:21:49.525Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 6,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-11T03:23:56.209Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 1,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-11T03:25:56.685Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 1,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "out/index.html",
+  "dir": "/home/dati/Documents/GitHub/ArenasLabs",
+  "kind": "software",
+  "start": "2026-12-11T02:42:57.220Z",
+  "by": "start.mjs",
+  "url": null,
+  "root": "out",
+  "category": "desarrollo de software a la medida",
+  "primary": "Hablemos de su proyecto"
+ },
+ "setupTold": true,
+ "session": "7c6f860c-4bec-48f1-9134-fa43628e246e",
+ "at": "2026-12-11T03:25:56.685Z",
+ "manual": true,
+ "roundKey": "0b8fee9527da0caf:eb04e16f",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "0b8fee9527da0caf",
+ "page": "out/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "copy-headings",
+    "where": "div.group > div.grid.grid--top > div.span-5.stack-4 > h3 \"Vinum Mundi, catálogo de vinos\"",
+    "msg": "\"Vinum Mundi, catálogo de vinos\" names no product, part, place or section (5 headings like it; at most one brand line per page) (and 4 more like it: \"Nuestro proceso de traba\", \"Descubrimiento de su neg\", \"Diseño de pantallas\", \"Soporte después de la en\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "div.group > div.grid.grid--top > div.span-5.stack-4 > h3 \"Vinum Mundi, catálogo de vinos\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#servicios / section#productos",
+    "msg": "243px between these sections, +72% against the median 141px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#servicios / section#productos"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "flush",
+    "where": "section#proceso > div.mo-lc__stage > div.mo-lc__cover",
+    "msg": "its first line sits 17px under the top edge of section#proceso, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#productos \"Productos de ArenasLabs. Software que cr\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "div.wrap > div.grid > article.card.card--row:nth-of-type(3) > h3 \"Paneles administrativos\"",
+    "msg": "the card title \"Paneles administrativos\" names no product, part, place or section (2 card titles like it) (and 1 more like it: \"Cobbly, gestión de talle\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Hablemos de su proyecto\"",
+    "msg": "\"Hablemos de su proyecto\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"Enviar mensaje\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#productos / section#proceso",
+    "msg": "89px between these sections, -45% against the median 163px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#nosotros / section#contacto",
+    "msg": "369px between these sections, +57% against the median 236px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#contacto / footer#contact",
+    "msg": "148px between these sections, -37% against the median 236px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#proceso / section#nosotros",
+    "msg": "uneven space at the edge of a band: 114px outside its edge, 34px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav > div.wrap.nav__bar > a.nav__logo \"ArenasLabs\"",
+    "msg": "\"ArenasLabs\" opens a section headed \"Software a la medida para pymes\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(3) \"Paneles administrativosEdite sin escribi\"",
+    "msg": "\"Paneles administrativosEdite sin escribi\" opens a section headed \"Servicios de desarrollo. Del sitio web al sistema \"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(1) \"Vinum MundiVinos sobre un globo 3D\"",
+    "msg": "\"Vinum MundiVinos sobre un globo 3D\" opens a section headed \"Productos de ArenasLabs. Software que creamos y ma\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(2) \"CobblyTalleres de calzado\"",
+    "msg": "\"CobblyTalleres de calzado\" opens a section headed \"Productos de ArenasLabs. Software que creamos y ma\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(3) \"DSP3DEspacios reales en 3D\"",
+    "msg": "\"DSP3DEspacios reales en 3D\" opens a section headed \"Productos de ArenasLabs. Software que creamos y ma\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Nosotros\"",
+    "msg": "\"Nosotros\" opens a section headed \"ArenasLabs, desde 2023. Software para empresas y n\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(1) \"Desarrollo webSitios rápidos y\"",
+    "msg": "3 entries of one menu go to the same place (#servicios): \"Desarrollo webSitios rápidos y\", \"Sistemas a la medidaSu operaci\", \"Paneles administrativosEdite s\"",
+    "fix": "give each menu entry its own target (its section, its tab, its page), or show fewer entries",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(1) \"Vinum MundiVinos sobre un glob\"",
+    "msg": "3 entries of one menu go to the same place (#productos): \"Vinum MundiVinos sobre un glob\", \"CobblyTalleres de calzado\", \"DSP3DEspacios reales en 3D\"",
+    "fix": "give each menu entry its own target (its section, its tab, its page), or show fewer entries",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "label-centre",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Hablemos de su proyecto\"",
+    "msg": "its label sits 18px off-centre (25px of room at the left, 43px at the right) (and 1 more like it: \"Enviar mensaje\")",
+    "fix": "centre the label in its button, or fill the empty side with an icon",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav",
+    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"hablemos de su proyecto\"",
+    "msg": "\"hablemos de su proyecto\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "form-send",
+    "where": "section#contacto > div.wrap > div.grid.grid--top:nth-of-type(2) > form.form.contact-form \"mailto:hola@arenaslabs.example\"",
+    "msg": "the form opens a mail to hola@arenaslabs.example: a stand-in until the client gives its form address; list it in the report",
+    "fix": "send the form to the client's address (data-endpoint) and show the confirmation only after it answers; list a mailto stand-in in the report",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "ol.steps.span-5 > li:nth-of-type(1) > div > p \"Escuchamos cómo trabaja hoy y definimos \"",
+    "msg": "4 text blocks start on a left line at x 132, 52px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also \"Le mostramos las pantallas antes\", \"Programamos por partes y usted r\", \"Seguimos con ajustes y mejoras c\") (it is in a scroll scene: told as a WARN) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#servicios \"Servicios de desarrollo. Del sitio web a\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "stagger",
+    "where": "section#servicios > div.wrap > div.grid \"Desarrollo web Sitios que cargan rápido \"",
+    "msg": "3 rows start at 2 different left offsets (+0, +5, +5px)",
+    "fix": "start every row of the list on one left edge",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "div.wrap > div.group > div.grid.grid--top > div.glass.globe-box \"Vinum Mundi, catálogo de vinos Un catálo\"",
+    "msg": "stacked at this width, the visual starts 19px under the text and buttons above it (\"Vinum Mundi, catálogo de vinos\"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#proceso > div.wrap > div.grid.grid--top > div.glass.plan-box \"01 Descubrimiento de su negocio Escucham\"",
+    "msg": "stacked at this width, the visual starts 15px under the text and buttons above it (\"01 Descubrimiento de su negoci\"): it reads glued to them (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "label-centre",
+    "where": "div.grid.grid--top > form.form.contact-form > div.btn-row > button.btn.btn--primary \"Enviar mensaje\"",
+    "msg": "its label sits 18px off-centre (82px of room at the left, 100px at the right)",
+    "fix": "centre the label in its button, or fill the empty side with an icon",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 107,
+   "layout": 4
+  }
+ },
+ "open": [
+  {
+   "check": "section-gaps",
+   "where": "section#servicios / section#productos",
+   "msg": "243px between these sections, +72% against the median 141px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#servicios / section#productos"
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "copy-headings",
+   "where": "div.group > div.grid.grid--top > div.span-5.stack-4 > h3 \"Vinum Mundi, catálogo de vinos\"",
+   "msg": "\"Vinum Mundi, catálogo de vinos\" names no product, part, place or section (5 headings like it; at most one brand line per page) (and 4 more like it: \"Nuestro proceso de traba\", \"Descubrimiento de su neg\", \"Diseño de pantallas\", \"Soporte después de la en\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "div.group > div.grid.grid--top > div.span-5.stack-4 > h3 \"Vinum Mundi, catálogo de vinos\""
+   ],
+   "reason": "The page is in Spanish and the checker's section nouns are English only; each of these headings names its thing: a product with its category (catálogo de vinos), the work process (proceso de trabajo) and its steps."
+  }
+ ],
+ "warnCount": 27,
+ "openTold": true
+}

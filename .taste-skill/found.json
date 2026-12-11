@@ -1,0 +1,26 @@
+{
+ "note": "Live search results (photos.mjs search): candidates, each looked at full size before use and listed in the build report as a stand-in.",
+ "photos": [
+  {
+   "id": "f187101720",
+   "source": "commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg",
+   "width": 7360,
+   "height": 4912,
+   "ratio": 1.5,
+   "orientation": "landscape",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg",
+   "alt": "Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting",
+   "subject": "stand-in",
+   "tone": "mid",
+   "calm": "none",
+   "standIn": true,
+   "query": "modern apartment living room interior",
+   "series": "modern living room",
+   "at": "2026-12-11T02:50:45.665Z"
+  }
+ ]
+}
