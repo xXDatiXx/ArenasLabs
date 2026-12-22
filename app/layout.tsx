@@ -50,9 +50,6 @@ const KIT_CSS = [
   "/assets/layout/layout.css",
   "/assets/icons/icon.css",
   "/assets/ui/base.css",
-  "/assets/ui/stat/fragment.css",
-  "/assets/ui/checklist/fragment.css",
-  "/assets/diagrams/diagram.css",
 ];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -62,7 +59,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       data-type="software"
       data-radius="soft"
       data-ground="sage"
-      data-buttons="arrow"
+      data-buttons="block"
       data-motion=""
       suppressHydrationWarning
     >
@@ -78,9 +75,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         ))}
         <script dangerouslySetInnerHTML={{ __html: BOOT }} />
         <script src={asset("/assets/backgrounds/backgrounds.js")} />
-        <link rel="modulepreload" href={asset("/assets/moments/moments.js")} />
-        <link rel="modulepreload" href={asset("/assets/moments/lib.js")} />
-        <link rel="modulepreload" href={asset("/assets/moments/line-carries-colour/moment.js")} />
       </head>
       <body suppressHydrationWarning>{children}</body>
     </html>
