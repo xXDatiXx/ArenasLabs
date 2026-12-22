@@ -1,21 +1,21 @@
 import type { Metadata, Viewport } from "next";
+import { asset, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
-const SITE = "https://arenaslabs.com.mx";
 const TITLE = "ArenasLabs: software a la medida para pymes en México";
 const DESCRIPTION =
   "Desarrollo web, sistemas a la medida y paneles administrativos para empresas y negocios pequeños que buscan buena calidad a un precio razonable.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE),
+  metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/" },
-  icons: { icon: { url: "/favicon.svg", type: "image/svg+xml" } },
+  icons: { icon: { url: asset("/favicon.svg"), type: "image/svg+xml" } },
   openGraph: {
     type: "website",
     locale: "es_MX",
-    url: SITE,
+    url: SITE_URL,
     siteName: "ArenasLabs",
     title: TITLE,
     description: "Sitios web, sistemas y paneles administrativos para empresas y negocios pequeños, desde 2023.",
@@ -74,13 +74,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap"
         />
         {KIT_CSS.map((href) => (
-          <link key={href} rel="stylesheet" href={href} precedence="kit" />
+          <link key={href} rel="stylesheet" href={asset(href)} precedence="kit" />
         ))}
         <script dangerouslySetInnerHTML={{ __html: BOOT }} />
-        <script src="/assets/backgrounds/backgrounds.js" />
-        <link rel="modulepreload" href="/assets/moments/moments.js" />
-        <link rel="modulepreload" href="/assets/moments/lib.js" />
-        <link rel="modulepreload" href="/assets/moments/line-carries-colour/moment.js" />
+        <script src={asset("/assets/backgrounds/backgrounds.js")} />
+        <link rel="modulepreload" href={asset("/assets/moments/moments.js")} />
+        <link rel="modulepreload" href={asset("/assets/moments/lib.js")} />
+        <link rel="modulepreload" href={asset("/assets/moments/line-carries-colour/moment.js")} />
       </head>
       <body suppressHydrationWarning>{children}</body>
     </html>

@@ -139,7 +139,7 @@ header.nav { background: var(--p-bg); }
 .site__h { font: 500 17px/1.15 var(--font-display); letter-spacing: -0.02em; margin: 0 0 8px; }
 .site__p { color: var(--p-muted); margin: 0 0 12px; }
 .site__btn { display: inline-flex; height: 26px; padding: 0 10px; align-items: center; border-radius: 7px; background: var(--p-accent); color: #fff; font-weight: 500; }
-.site__img { border-radius: 8px; min-height: 120px; background: url("/assets/img/photo-f187101720-500.webp") center / cover; }
+.site__img { border-radius: 8px; min-height: 120px; background: url("../public/assets/img/photo-f187101720-500.webp") center / cover; }
 
 /* ------------------------------------------------------------------ */
 /* Products */

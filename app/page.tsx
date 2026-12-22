@@ -1,4 +1,5 @@
 import KitScripts from "@/components/KitScripts";
+import { asset, BASE_PATH } from "@/lib/site";
 
 /*
   type: software (a software studio: it is hired for projects and sells its own products)
@@ -222,7 +223,7 @@ export default function Home() {
                 </div>
                 <div className="glass globe-box span-7 start-6" role="img" aria-label="Vinum Mundi: un globo con los países vinícolas resaltados y la ficha de un vino">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img className="globe" src="/assets/img/globe.svg" alt="" width="560" height="560" />
+                  <img className="globe" src={asset("/assets/img/globe.svg")} alt="" width="560" height="560" />
                   <div className="wine-card ui" aria-hidden="true">
                     <b>Malbec Reserva</b>
                     <dl><dt>Región</dt><dd>Mendoza, Argentina</dd><dt>Añada</dt><dd>2021</dd><dt>Tipo</dt><dd>Tinto</dd></dl>
@@ -257,8 +258,8 @@ export default function Home() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     className="frame__img"
-                    src="/assets/img/photo-f187101720-960.webp"
-                    srcSet="/assets/img/photo-f187101720-500.webp 500w, /assets/img/photo-f187101720-960.webp 960w, /assets/img/photo-f187101720.webp 1280w"
+                    src={asset("/assets/img/photo-f187101720-960.webp")}
+                    srcSet={`${BASE_PATH}/assets/img/photo-f187101720-500.webp 500w, ${BASE_PATH}/assets/img/photo-f187101720-960.webp 960w, ${BASE_PATH}/assets/img/photo-f187101720.webp 1280w`}
                     sizes="(max-width: 1023px) 100vw, 50vw"
                     width="1280" height="853"
                     alt="Sala de un departamento con sillón, mesa de centro y ventanal, lista para recorrerse en 3D"
@@ -337,7 +338,7 @@ export default function Home() {
                   <div key={t.id} className="tool" aria-hidden="true">
                     <span className="ic-tile">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img className={`ic ${t.cls ?? ""}`} data-icon={t.id} src={`/assets/icons/${t.id}.svg`} alt="" width="40" height="40" />
+                      <img className={`ic ${t.cls ?? ""}`} data-icon={t.id} src={asset(`/assets/icons/${t.id}.svg`)} alt="" width="40" height="40" />
                     </span>
                     <span>{t.name}</span>
                   </div>
@@ -357,8 +358,8 @@ export default function Home() {
               <div className="span-5">
                 <p className="t-lead measure">Escríbanos por el formulario, por correo o por WhatsApp. Le respondemos con preguntas concretas y una propuesta.</p>
                 <dl className="contact-list">
-                  <div><dt><img className="ic" src="/assets/icons/ui-mail.svg" alt="" width="32" height="32" />Correo</dt><dd><Pending>Pendiente: correo de contacto</Pending></dd></div>
-                  <div><dt><img className="ic" src="/assets/icons/whatsapp.svg" alt="" width="32" height="32" />WhatsApp</dt><dd><Pending>Pendiente: número de WhatsApp</Pending></dd></div>
+                  <div><dt><img className="ic" src={asset("/assets/icons/ui-mail.svg")} alt="" width="32" height="32" />Correo</dt><dd><Pending>Pendiente: correo de contacto</Pending></dd></div>
+                  <div><dt><img className="ic" src={asset("/assets/icons/whatsapp.svg")} alt="" width="32" height="32" />WhatsApp</dt><dd><Pending>Pendiente: número de WhatsApp</Pending></dd></div>
                 </dl>
               </div>
               <form
